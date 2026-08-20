@@ -1,0 +1,42 @@
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+
+# Keep the template
+!.env.example
+
+# =========================
+# Data
+# =========================
+data/
+
+# =========================
+# Generated ML artifacts
+# =========================
+notebooks/models/*.pkl
+notebooks/models/*.joblib
+notebooks/models/*.index
+notebooks/models/*.npy
+notebooks/models/*.parquet
+
+# Generated artifacts directly in notebooks
+notebooks/*.npy
+notebooks/*.index
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,270 @@
+{
+  "Belt Drift": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Damage": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Skirting": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Tension": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Cleaner/Plough": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Cut (Sample)": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Belt Rip Detector": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Roller Failure": {
+    "family": "Mechanical",
+    "mechanism": "Rotating component failure"
+  },
+  "Bearing Failure": {
+    "family": "Mechanical",
+    "mechanism": "Rotating component failure"
+  },
+  "Brake Failure": {
+    "family": "Mechanical",
+    "mechanism": "Rotating component failure"
+  },
+  "Scraper": {
+    "family": "Mechanical",
+    "mechanism": "Belt / Conveyor issue"
+  },
+  "Build up": {
+    "family": "Mechanical",
+    "mechanism": "Material accumulation"
+  },
+  "Machine Move": {
+    "family": "Mechanical",
+    "mechanism": "Structural / position"
+  },
+  "Adjustment": {
+    "family": "Mechanical",
+    "mechanism": "Structural / position"
+  },
+  "Rake Inspection": {
+    "family": "Mechanical",
+    "mechanism": "Structural / position"
+  },
+  "Motor Failure": {
+    "family": "Electrical",
+    "mechanism": "Motor / Drive failure"
+  },
+  "Motor Trip": {
+    "family": "Electrical",
+    "mechanism": "Motor / Drive failure"
+  },
+  "Drive Failure": {
+    "family": "Electrical",
+    "mechanism": "Motor / Drive failure"
+  },
+  "Contactor Trip": {
+    "family": "Electrical",
+    "mechanism": "Motor / Drive failure"
+  },
+  "Contactor Failure": {
+    "family": "Electrical",
+    "mechanism": "Motor / Drive failure"
+  },
+  "Electrical Failure": {
+    "family": "Electrical",
+    "mechanism": "Electrical fault"
+  },
+  "Electrical Trip": {
+    "family": "Electrical",
+    "mechanism": "Electrical fault"
+  },
+  "Cable Damage": {
+    "family": "Electrical",
+    "mechanism": "Electrical fault"
+  },
+  "Cable Fault": {
+    "family": "Electrical",
+    "mechanism": "Electrical fault"
+  },
+  "Power Failure": {
+    "family": "Electrical",
+    "mechanism": "Electrical fault"
+  },
+  "Instrument Failure": {
+    "family": "Instrumentation",
+    "mechanism": "Sensor / Instrument fault"
+  },
+  "Instrument False Trip": {
+    "family": "Instrumentation",
+    "mechanism": "False trip / Interlock"
+  },
+  "instrumentation Trip": {
+    "family": "Instrumentation",
+    "mechanism": "False trip / Interlock"
+  },
+  "Anti Collision": {
+    "family": "Instrumentation",
+    "mechanism": "Safety system"
+  },
+  "Emergency Stop": {
+    "family": "Instrumentation",
+    "mechanism": "Safety system"
+  },
+  "Encoder Trip": {
+    "family": "Instrumentation",
+    "mechanism": "Sensor / Instrument fault"
+  },
+  "Control Logic": {
+    "family": "Instrumentation",
+    "mechanism": "PLC / Control logic"
+  },
+  "Communications Failure": {
+    "family": "Instrumentation",
+    "mechanism": "PLC / Control logic"
+  },
+  "Communications Fault": {
+    "family": "Instrumentation",
+    "mechanism": "PLC / Control logic"
+  },
+  "Communication Trip": {
+    "family": "Instrumentation",
+    "mechanism": "PLC / Control logic"
+  },
+  "Calibration Error": {
+    "family": "Instrumentation",
+    "mechanism": "Sensor / Instrument fault"
+  },
+  "Position Fault": {
+    "family": "Instrumentation",
+    "mechanism": "Sensor / Instrument fault"
+  },
+  "Blocked Chute": {
+    "family": "Process / Material",
+    "mechanism": "Chute / Flow blockage"
+  },
+  "Blockage": {
+    "family": "Process / Material",
+    "mechanism": "Chute / Flow blockage"
+  },
+  "Blocked": {
+    "family": "Process / Material",
+    "mechanism": "Chute / Flow blockage"
+  },
+  "Blocked Filter": {
+    "family": "Process / Material",
+    "mechanism": "Chute / Flow blockage"
+  },
+  "Bogged": {
+    "family": "Process / Material",
+    "mechanism": "Chute / Flow blockage"
+  },
+  "High turbidity": {
+    "family": "Process / Material",
+    "mechanism": "Process parameter deviation"
+  },
+  "High Temp": {
+    "family": "Process / Material",
+    "mechanism": "Process parameter deviation"
+  },
+  "High Density": {
+    "family": "Process / Material",
+    "mechanism": "Process parameter deviation"
+  },
+  "Low Flow": {
+    "family": "Process / Material",
+    "mechanism": "Process parameter deviation"
+  },
+  "No feed": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "low feed rate": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "Insufficient Water": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "Water": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "Tank Level": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "Bin Level": {
+    "family": "Process / Material",
+    "mechanism": "Feed / Material flow"
+  },
+  "Process Control": {
+    "family": "Process / Material",
+    "mechanism": "Process parameter deviation"
+  },
+  "Process Cleaning": {
+    "family": "Process / Material",
+    "mechanism": "Maintenance operation"
+  },
+  "Air Receiver": {
+    "family": "Process / Material",
+    "mechanism": "Pneumatic / Hydraulic"
+  },
+  "Valve Failure": {
+    "family": "Hydraulic / Pneumatic",
+    "mechanism": "Valve / Actuator failure"
+  },
+  "Pump Failure": {
+    "family": "Hydraulic / Pneumatic",
+    "mechanism": "Pump failure"
+  },
+  "Scheduled Maintenance": {
+    "family": "Operational",
+    "mechanism": "Planned maintenance"
+  },
+  "Unscheduled maintenance": {
+    "family": "Operational",
+    "mechanism": "Unplanned intervention"
+  },
+  "New job creation": {
+    "family": "Operational",
+    "mechanism": "Planned maintenance"
+  },
+  "Standby": {
+    "family": "Operational",
+    "mechanism": "Operational decision"
+  },
+  "Sequence Failed to Start": {
+    "family": "Operational",
+    "mechanism": "Start-up failure"
+  },
+  "Diverter Gate Failure": {
+    "family": "Operational",
+    "mechanism": "Structural / position"
+  },
+  "Agitator Failure": {
+    "family": "Mechanical",
+    "mechanism": "Rotating component failure"
+  },
+  "other": {
+    "family": "Unknown",
+    "mechanism": "Insufficient data"
+  },
+  "Fire Alarm": {
+    "family": "External / Environmental",
+    "mechanism": "Safety event"
+  },
+  "Exciter Oil Change": {
+    "family": "Mechanical",
+    "mechanism": "Rotating component failure"
+  }
+}
