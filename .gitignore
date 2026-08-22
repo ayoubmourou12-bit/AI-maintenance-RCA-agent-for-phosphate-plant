@@ -23,11 +23,8 @@ data/
 # =========================
 # Generated ML artifacts
 # =========================
-notebooks/models/*.pkl
-notebooks/models/*.joblib
-notebooks/models/*.index
-notebooks/models/*.npy
-notebooks/models/*.parquet
+notebooks/models/
+
 
 # Generated artifacts directly in notebooks
 notebooks/*.npy

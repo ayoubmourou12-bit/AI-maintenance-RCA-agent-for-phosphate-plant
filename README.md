@@ -1,7 +1,6 @@
 # Maintenance AI — Système d'Aide à la Décision pour la Maintenance Industrielle
 
-**Projet de Fin d'Année (PFA) — 2IA, ENSIAS, Université Mohammed V, Rabat**
-Encadrant : Pr. Mohamed Lazaar — Semestre 4, MLOps
+
 
 ---
 
