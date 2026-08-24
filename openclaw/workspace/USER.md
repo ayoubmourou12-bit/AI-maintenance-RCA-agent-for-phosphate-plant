@@ -1,0 +1,5 @@
+- **Name:** Ayoub Mourou
+- **What to call them:** Ayoub
+- **Pronouns:** He/Him
+- **Timezone:** Africa/Casablanca
+- **Notes:** Working on ML pipelines, MLOps, diabetes project.

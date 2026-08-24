@@ -37,3 +37,8 @@ notebooks/*.index
 .idea/
 .DS_Store
 Thumbs.db
+# =========================
+# openclaw
+openclaw/workspace/*.json
+openclaw/workspace/memory/equipment/
+# =========================
