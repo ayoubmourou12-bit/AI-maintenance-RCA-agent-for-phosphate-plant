@@ -1,0 +1,47 @@
+name: CI — Maintenance AI Tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: "pip"
+
+      - name: Install core test dependencies (fast CPU-only CI)
+        run: |
+          python -m pip install --upgrade pip
+          pip install \
+            fastapi==0.115.0 \
+            uvicorn==0.30.0 \
+            pydantic==2.7.0 \
+            scikit-learn==1.6.1 \
+            numpy==1.26.4 \
+            pandas==2.2.2 \
+            pyarrow==16.0.0 \
+            joblib==1.4.2 \
+            faiss-cpu==1.9.0 \
+            shap==0.45.0 \
+            python-dotenv==1.0.1 \
+            requests==2.32.0 \
+            httpx==0.27.0 \
+            pytest>=8.0.0
+
+      - name: Validate taxonomy.json schema
+        run: |
+          python -c "import json; d=json.load(open('config/taxonomy.json', encoding='utf-8')); assert len(d) >= 80; assert all('family' in v and 'mechanism' in v for v in d.values()); print(f'Taxonomy valid: {len(d)} causes')"
+
+      - name: Run unit & API contract tests
+        run: pytest -v

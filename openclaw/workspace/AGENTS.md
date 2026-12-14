@@ -225,4 +225,4 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 
 ## Skills
 
-- maintenance: AI maintenance decision support (requires api running on localhost:8000)
+- maintenance: AI maintenance decision support (requires api running on host.docker.internal:8000)

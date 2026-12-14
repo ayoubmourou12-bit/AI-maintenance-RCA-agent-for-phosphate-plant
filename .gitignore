@@ -5,30 +5,25 @@
 venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
 
 # =========================
 # Environment / Secrets
 # =========================
 .env
 .env.*
-
-# Keep the template
 !.env.example
 
 # =========================
-# Data
+# Data & Generated Artifacts
 # =========================
 data/
-
-# =========================
-# Generated ML artifacts
-# =========================
+artifacts/
 notebooks/models/
-
-
-# Generated artifacts directly in notebooks
 notebooks/*.npy
 notebooks/*.index
+notebooks/*.png
 
 # =========================
 # IDE / OS
@@ -37,8 +32,9 @@ notebooks/*.index
 .idea/
 .DS_Store
 Thumbs.db
+
 # =========================
-# openclaw
+# OpenClaw runtime state
+# =========================
 openclaw/workspace/*.json
 openclaw/workspace/memory/equipment/
-# =========================

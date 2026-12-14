@@ -1,0 +1,55 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: maintenance-ai-api
+    ports:
+      - "8000:8000"
+    environment:
+      - ARTIFACTS_DIR=artifacts
+      - DATA_DIR=data
+      - CONFIG_DIR=config
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data
+      - ./config:/app/config:ro
+      - hf_cache:/app/.cache/huggingface
+    command: ["uvicorn", "src.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 45s
+    restart: unless-stopped
+    networks:
+      - maintenance-net
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: maintenance-ai-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    volumes:
+      - ./config:/app/config:ro
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - maintenance-net
+
+volumes:
+  hf_cache:
+
+networks:
+  maintenance-net:
+    name: maintenance-net
+    driver: bridge

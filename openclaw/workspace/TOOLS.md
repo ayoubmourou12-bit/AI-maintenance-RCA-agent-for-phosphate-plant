@@ -45,6 +45,6 @@ Add whatever helps you do your job. This is your cheat sheet.
 
 
 ## Maintenance AI API
-- URL: http://localhost:8000
-- Start: cd C:\Users\Ayoub Mourou\maintenance-ai && uvicorn api.main:app --port 8000
-- Health check: curl http://localhost:8000/health
+- URL (from Docker sandbox): http://host.docker.internal:8000
+- Start (on Windows host): cd C:\Users\Ayoub Mourou\maintenance-ai; .\.venv\Scripts\activate; uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+- Health check: curl -sS http://host.docker.internal:8000/health

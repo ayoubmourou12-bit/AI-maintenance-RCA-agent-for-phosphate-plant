@@ -1,0 +1,11 @@
+.venv/
+venv/
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+notebooks/
+tests/
+openclaw/
+*.png
