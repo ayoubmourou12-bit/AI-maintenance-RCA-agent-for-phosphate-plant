@@ -44,4 +44,4 @@ jobs:
           python -c "import json; d=json.load(open('config/taxonomy.json', encoding='utf-8')); assert len(d) >= 80; assert all('family' in v and 'mechanism' in v for v in d.values()); print(f'Taxonomy valid: {len(d)} causes')"
 
       - name: Run unit & API contract tests
-        run: pytest -v
+        run: python -m pytest -v
